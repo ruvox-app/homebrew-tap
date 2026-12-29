@@ -3,9 +3,9 @@
 class Ruvox < Formula
   desc "Install and operate ruvox on Kubernetes or a Linux Docker host"
   homepage "https://www.npmjs.com/package/ruvox"
-  url "https://registry.npmjs.org/ruvox/-/ruvox-0.5.0.tgz"
-  version "0.5.0"
-  sha256 "ad5c633735cb01be66216cc8cdfbaf36a3ab180094d12435f07e6578b7278eda"
+  url "https://registry.npmjs.org/ruvox/-/ruvox-0.6.0.tgz"
+  version "0.6.0"
+  sha256 "3000341575f53d462db9e78339b3d826dbc466811a76f4421f92126b713975ed"
   license :cannot_represent
 
   depends_on "node"
